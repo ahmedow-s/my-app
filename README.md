@@ -1,50 +1,119 @@
-# Welcome to your Expo app 👋
+# Кафе Меню - React Native Приложение
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Мобильное приложение для кафе с системой заказов через QR-коды столов.
 
-## Get started
+## 🚀 Возможности
 
-1. Install dependencies
+- **QR-сканирование столов** - Быстрое определение стола через камеру
+- **Интерактивное меню** - Просмотр позиций по категориям с фильтрами
+- **Корзина заказов** - Добавление позиций и оформление заказа
+- **Отслеживание заказов** - Реальное время статуса приготовления
+- **Панель менеджера** - Управление меню и заказами
+- **Акции и бонусы** - Специальные предложения
+- **Поддержка** - FAQ и контактная информация
 
-   ```bash
-   npm install
-   ```
+## 🛠 Технологии
 
-2. Start the app
+- **React Native** с Expo
+- **TypeScript** для типизации
+- **Expo Router** для навигации
+- **Linear Gradients** для красивого UI
+- **React Native Reanimated** для анимаций
+- **Expo Barcode Scanner** для QR-кодов
 
-   ```bash
-   npx expo start
-   ```
+## 📱 Скриншоты
 
-In the output, you'll find options to open the app in a
+### Главный экран
+- Hero секция с быстрыми действиями
+- Фильтры по категориям меню
+- Анимированные карточки блюд
+- Нижняя панель навигации
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+### Менеджер
+- Авторизация по PIN
+- Статистика заказов
+- Управление доступностью позиций
+- Обновление статусов заказов
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+### Заказы
+- Отслеживание активных заказов
+- История по столам
+- Детали заказов
 
-## Get a fresh project
-
-When you're ready, run:
+## 🏃‍♂️ Запуск
 
 ```bash
-npm run reset-project
+# Установка зависимостей
+npm install
+
+# Запуск в режиме разработки
+npx expo start
+
+# Запуск на Android
+npm run android
+
+# Запуск на iOS
+npm run ios
+
+# Запуск в веб-браузере
+npm run web
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+## 📁 Структура проекта
 
-## Learn more
+```
+my-app/
+├── app/                    # Экраны приложения
+│   ├── _layout.tsx        # Корневой layout
+│   ├── modal.tsx          # Модальное окно
+│   ├── (tabs)/            # Вкладки
+│   │   ├── _layout.tsx    # Layout вкладок
+│   │   ├── index.tsx      # Главный экран (Гости)
+│   │   ├── explore.tsx    # Экран менеджера
+│   │   └── orders.tsx     # Экран заказов
+│   ├── promo.tsx          # Акции
+│   └── help.tsx           # Помощь
+├── components/            # Переиспользуемые компоненты
+│   ├── bottom-dock.tsx    # Нижняя панель навигации
+│   ├── menu-card.tsx      # Карточка блюда
+│   ├── splash-screen.tsx  # Экран загрузки
+│   └── themed-*.tsx       # Темизированные компоненты
+├── contexts/              # React Context
+│   └── CafeContext.tsx    # Логика кафе
+├── constants/             # Константы
+│   └── theme.ts           # Цветовая тема
+├── hooks/                 # Кастомные хуки
+└── assets/                # Ресурсы
+    └── images/            # Иконки и изображения
+```
 
-To learn more about developing your project with Expo, look at the following resources:
+## 🎨 Дизайн
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+Приложение использует современный темный дизайн с градиентами:
+- Основной цвет: фиолетовый (#8b5cf6)
+- Акцентный: голубой (#06b6d4)
+- Темный фон: градиент от #0b1220 до #0f172a
 
-## Join the community
+## 🔧 Настройка
 
-Join our community of developers creating universal apps.
+### Меню
+Меню настраивается в `contexts/CafeContext.tsx` в массиве `initialMenu`.
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+### PIN менеджера
+PIN для входа в панель менеджера: `2049` (настраивается в `MANAGER_PIN`).
+
+### Цветовая тема
+Цвета настраиваются в `constants/theme.ts`.
+
+## 📋 TODO
+
+- [ ] Онлайн оплата
+- [ ] Push-уведомления о готовности заказов
+- [ ] Интеграция с POS-системами
+- [ ] Многоязычность
+- [ ] Темная/светлая тема
+- [ ] Оффлайн режим
+
+## 📄 Лицензия
+
+MIT License
